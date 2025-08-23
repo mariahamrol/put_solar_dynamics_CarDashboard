@@ -1,0 +1,14 @@
+--bare
+-I
+C:/Users/marha/Documents/solar_dynamics/dashboard_qml/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug
+-I
+C:/Qt/6.9.1/mingw_64/qml
+--resource
+C:/Users/marha/Documents/solar_dynamics/dashboard_qml/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.qt/rcc/qmake_dashboard_qml.qrc
+--resource
+C:/Users/marha/Documents/solar_dynamics/dashboard_qml/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.qt/rcc/appdashboard_qml_raw_qml_0.qrc
+C:/Users/marha/Documents/solar_dynamics/dashboard_qml/Main.qml
+C:/Users/marha/Documents/solar_dynamics/dashboard_qml/AudioInfoBox.qml
+C:/Users/marha/Documents/solar_dynamics/dashboard_qml/TextButton.qml
+--json
+C:/Users/marha/Documents/solar_dynamics/dashboard_qml/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/appdashboard_qml_qmllint.json

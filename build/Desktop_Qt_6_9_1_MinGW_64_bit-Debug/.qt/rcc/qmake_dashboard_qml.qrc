@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/dashboard_qml">
+    <file alias="qmldir">C:/Users/marha/Documents/solar_dynamics/dashboard_qml/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/dashboard_qml/qmldir</file>
+  </qresource>
+</RCC>
+

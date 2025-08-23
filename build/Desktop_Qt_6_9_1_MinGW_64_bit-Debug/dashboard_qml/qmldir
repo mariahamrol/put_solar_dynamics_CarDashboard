@@ -1,0 +1,7 @@
+module dashboard_qml
+typeinfo appdashboard_qml.qmltypes
+prefer :/qt/qml/dashboard_qml/
+Main 1.0 Main.qml
+AudioInfoBox 1.0 AudioInfoBox.qml
+TextButton 1.0 TextButton.qml
+

@@ -1,0 +1,8 @@
+<RCC>
+  <qresource prefix="/qt/qml/dashboard_qml/">
+    <file alias="Main.qml">C:/Users/marha/Documents/solar_dynamics/dashboard_qml/Main.qml</file>
+    <file alias="AudioInfoBox.qml">C:/Users/marha/Documents/solar_dynamics/dashboard_qml/AudioInfoBox.qml</file>
+    <file alias="TextButton.qml">C:/Users/marha/Documents/solar_dynamics/dashboard_qml/TextButton.qml</file>
+  </qresource>
+</RCC>
+
