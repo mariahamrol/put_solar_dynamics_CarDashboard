@@ -1032,9 +1032,12 @@
 	[
 		"C:/Users/marha/Documents/solar_dynamics/dashboard_qml/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.qt/rcc/qrc_appdashboard_qml_raw_qml_0.cpp",
 		"C:/Users/marha/Documents/solar_dynamics/dashboard_qml/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.qt/rcc/qrc_qmake_dashboard_qml.cpp",
-		"C:/Users/marha/Documents/solar_dynamics/dashboard_qml/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.rcc/qmlcache/appdashboard_qml_AudioInfoBox_qml.cpp",
+		"C:/Users/marha/Documents/solar_dynamics/dashboard_qml/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.rcc/qmlcache/appdashboard_qml_Battery_qml.cpp",
+		"C:/Users/marha/Documents/solar_dynamics/dashboard_qml/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.rcc/qmlcache/appdashboard_qml_InteractiveButtons_qml.cpp",
 		"C:/Users/marha/Documents/solar_dynamics/dashboard_qml/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.rcc/qmlcache/appdashboard_qml_Main_qml.cpp",
-		"C:/Users/marha/Documents/solar_dynamics/dashboard_qml/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.rcc/qmlcache/appdashboard_qml_TextButton_qml.cpp",
+		"C:/Users/marha/Documents/solar_dynamics/dashboard_qml/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.rcc/qmlcache/appdashboard_qml_Speedometer_qml.cpp",
+		"C:/Users/marha/Documents/solar_dynamics/dashboard_qml/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.rcc/qmlcache/appdashboard_qml_TemperatureGauge_qml.cpp",
+		"C:/Users/marha/Documents/solar_dynamics/dashboard_qml/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.rcc/qmlcache/appdashboard_qml_WarningIndicator_qml.cpp",
 		"C:/Users/marha/Documents/solar_dynamics/dashboard_qml/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.rcc/qmlcache/appdashboard_qml_qmlcache_loader.cpp",
 		"C:/Users/marha/Documents/solar_dynamics/dashboard_qml/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/appdashboard_qml_qmltyperegistrations.cpp"
 	],
@@ -1060,9 +1063,12 @@
 	[
 		"C:/Users/marha/Documents/solar_dynamics/dashboard_qml/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.qt/rcc/qrc_appdashboard_qml_raw_qml_0.cpp",
 		"C:/Users/marha/Documents/solar_dynamics/dashboard_qml/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.qt/rcc/qrc_qmake_dashboard_qml.cpp",
-		"C:/Users/marha/Documents/solar_dynamics/dashboard_qml/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.rcc/qmlcache/appdashboard_qml_AudioInfoBox_qml.cpp",
+		"C:/Users/marha/Documents/solar_dynamics/dashboard_qml/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.rcc/qmlcache/appdashboard_qml_Battery_qml.cpp",
+		"C:/Users/marha/Documents/solar_dynamics/dashboard_qml/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.rcc/qmlcache/appdashboard_qml_InteractiveButtons_qml.cpp",
 		"C:/Users/marha/Documents/solar_dynamics/dashboard_qml/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.rcc/qmlcache/appdashboard_qml_Main_qml.cpp",
-		"C:/Users/marha/Documents/solar_dynamics/dashboard_qml/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.rcc/qmlcache/appdashboard_qml_TextButton_qml.cpp",
+		"C:/Users/marha/Documents/solar_dynamics/dashboard_qml/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.rcc/qmlcache/appdashboard_qml_Speedometer_qml.cpp",
+		"C:/Users/marha/Documents/solar_dynamics/dashboard_qml/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.rcc/qmlcache/appdashboard_qml_TemperatureGauge_qml.cpp",
+		"C:/Users/marha/Documents/solar_dynamics/dashboard_qml/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.rcc/qmlcache/appdashboard_qml_WarningIndicator_qml.cpp",
 		"C:/Users/marha/Documents/solar_dynamics/dashboard_qml/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.rcc/qmlcache/appdashboard_qml_qmlcache_loader.cpp",
 		"C:/Users/marha/Documents/solar_dynamics/dashboard_qml/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/appdashboard_qml_qmltyperegistrations.cpp"
 	],

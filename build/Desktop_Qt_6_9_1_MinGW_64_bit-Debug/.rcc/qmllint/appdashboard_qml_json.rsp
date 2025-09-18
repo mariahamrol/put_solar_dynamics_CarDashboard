@@ -8,7 +8,10 @@ C:/Users/marha/Documents/solar_dynamics/dashboard_qml/build/Desktop_Qt_6_9_1_Min
 --resource
 C:/Users/marha/Documents/solar_dynamics/dashboard_qml/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.qt/rcc/appdashboard_qml_raw_qml_0.qrc
 C:/Users/marha/Documents/solar_dynamics/dashboard_qml/Main.qml
-C:/Users/marha/Documents/solar_dynamics/dashboard_qml/AudioInfoBox.qml
-C:/Users/marha/Documents/solar_dynamics/dashboard_qml/TextButton.qml
+C:/Users/marha/Documents/solar_dynamics/dashboard_qml/TemperatureGauge.qml
+C:/Users/marha/Documents/solar_dynamics/dashboard_qml/WarningIndicator.qml
+C:/Users/marha/Documents/solar_dynamics/dashboard_qml/InteractiveButtons.qml
+C:/Users/marha/Documents/solar_dynamics/dashboard_qml/Speedometer.qml
+C:/Users/marha/Documents/solar_dynamics/dashboard_qml/Battery.qml
 --json
 C:/Users/marha/Documents/solar_dynamics/dashboard_qml/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/appdashboard_qml_qmllint.json

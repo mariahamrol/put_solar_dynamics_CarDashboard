@@ -1,8 +1,11 @@
 <RCC>
   <qresource prefix="/qt/qml/dashboard_qml/">
     <file alias="Main.qml">C:/Users/marha/Documents/solar_dynamics/dashboard_qml/Main.qml</file>
-    <file alias="AudioInfoBox.qml">C:/Users/marha/Documents/solar_dynamics/dashboard_qml/AudioInfoBox.qml</file>
-    <file alias="TextButton.qml">C:/Users/marha/Documents/solar_dynamics/dashboard_qml/TextButton.qml</file>
+    <file alias="TemperatureGauge.qml">C:/Users/marha/Documents/solar_dynamics/dashboard_qml/TemperatureGauge.qml</file>
+    <file alias="WarningIndicator.qml">C:/Users/marha/Documents/solar_dynamics/dashboard_qml/WarningIndicator.qml</file>
+    <file alias="InteractiveButtons.qml">C:/Users/marha/Documents/solar_dynamics/dashboard_qml/InteractiveButtons.qml</file>
+    <file alias="Speedometer.qml">C:/Users/marha/Documents/solar_dynamics/dashboard_qml/Speedometer.qml</file>
+    <file alias="Battery.qml">C:/Users/marha/Documents/solar_dynamics/dashboard_qml/Battery.qml</file>
   </qresource>
 </RCC>
 

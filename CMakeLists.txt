@@ -17,8 +17,13 @@ qt_add_qml_module(appdashboard_qml
     VERSION 1.0
     QML_FILES
         Main.qml
-        QML_FILES AudioInfoBox.qml
-        QML_FILES TextButton.qml
+        QML_FILES
+        QML_FILES
+        QML_FILES TemperatureGauge.qml
+        QML_FILES WarningIndicator.qml
+        QML_FILES InteractiveButtons.qml
+        QML_FILES Speedometer.qml
+        QML_FILES Battery.qml
 )
 
 # Qt for iOS sets MACOSX_BUNDLE_GUI_IDENTIFIER automatically since Qt 6.1.

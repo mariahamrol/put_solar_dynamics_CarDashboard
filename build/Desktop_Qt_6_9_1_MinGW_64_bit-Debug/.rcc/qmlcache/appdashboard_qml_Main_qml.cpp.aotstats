@@ -4,220 +4,148 @@
             {
                 "entries": [
                     {
-                        "codegenSuccessful": true,
-                        "column": 21,
-                        "durationMicroseconds": 263,
-                        "errorMessage": "",
-                        "functionName": "bottom",
-                        "line": 31
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 19,
-                        "durationMicroseconds": 67,
-                        "errorMessage": "",
-                        "functionName": "left",
-                        "line": 32
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 21,
-                        "durationMicroseconds": 47,
-                        "errorMessage": "Cannot access value for name battery_level",
-                        "functionName": "height",
-                        "line": 41
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 27,
-                        "durationMicroseconds": 65,
-                        "errorMessage": "",
-                        "functionName": "left",
-                        "line": 38
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 28,
-                        "durationMicroseconds": 67,
-                        "errorMessage": "",
-                        "functionName": "right",
-                        "line": 39
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 29,
-                        "durationMicroseconds": 52,
-                        "errorMessage": "",
-                        "functionName": "bottom",
-                        "line": 40
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 52,
-                        "durationMicroseconds": 54,
-                        "errorMessage": "Cannot access value for name battery_level",
-                        "functionName": "color",
-                        "line": 44
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 52,
-                        "durationMicroseconds": 28,
-                        "errorMessage": "Cannot access value for name battery_level",
-                        "functionName": "color",
-                        "line": 45
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 80,
-                        "durationMicroseconds": 59,
-                        "errorMessage": "",
-                        "functionName": "type",
-                        "line": 47
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 19,
-                        "durationMicroseconds": 21,
-                        "errorMessage": "Cannot access value for name battery_level",
-                        "functionName": "text",
-                        "line": 52
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 31,
-                        "durationMicroseconds": 46,
-                        "errorMessage": "",
-                        "functionName": "centerIn",
-                        "line": 51
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 26,
-                        "durationMicroseconds": 64,
-                        "errorMessage": "",
-                        "functionName": "family",
-                        "line": 55
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 22,
-                        "durationMicroseconds": 39,
-                        "errorMessage": "",
-                        "functionName": "family",
-                        "line": 65
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 35,
-                        "durationMicroseconds": 54,
-                        "errorMessage": "",
-                        "functionName": "horizontalCenter",
-                        "line": 66
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 22,
-                        "durationMicroseconds": 48,
-                        "errorMessage": "",
-                        "functionName": "top",
-                        "line": 67
-                    },
-                    {
                         "codegenSuccessful": false,
                         "column": 18,
-                        "durationMicroseconds": 1544,
-                        "errorMessage": "Cannot access value for name speed",
-                        "functionName": "onPaint",
-                        "line": 78
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 27,
-                        "durationMicroseconds": 37,
-                        "errorMessage": "",
-                        "functionName": "centerIn",
-                        "line": 77
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 18,
-                        "durationMicroseconds": 328,
-                        "errorMessage": "Instruction \"generate_StoreLocal\" not implemented",
-                        "functionName": "onPaint",
-                        "line": 173
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 20,
-                        "durationMicroseconds": 59,
-                        "errorMessage": "",
-                        "functionName": "right",
-                        "line": 168
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 21,
-                        "durationMicroseconds": 48,
-                        "errorMessage": "",
-                        "functionName": "bottom",
-                        "line": 169
-                    },
-                    {
-                        "codegenSuccessful": false,
-                        "column": 18,
-                        "durationMicroseconds": 318,
-                        "errorMessage": "Instruction \"generate_StoreLocal\" not implemented",
-                        "functionName": "onPaint",
-                        "line": 258
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 20,
-                        "durationMicroseconds": 52,
-                        "errorMessage": "",
-                        "functionName": "right",
-                        "line": 253
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 19,
-                        "durationMicroseconds": 46,
-                        "errorMessage": "",
-                        "functionName": "top",
-                        "line": 254
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 18,
-                        "durationMicroseconds": 60,
-                        "errorMessage": "",
-                        "functionName": "top",
-                        "line": 340
-                    },
-                    {
-                        "codegenSuccessful": true,
-                        "column": 19,
-                        "durationMicroseconds": 42,
-                        "errorMessage": "",
-                        "functionName": "left",
-                        "line": 341
+                        "durationMicroseconds": 81,
+                        "errorMessage": "Cannot access value for name battery_level",
+                        "functionName": "battery",
+                        "line": 26
                     },
                     {
                         "codegenSuccessful": true,
                         "column": 23,
-                        "durationMicroseconds": 42,
+                        "durationMicroseconds": 155,
                         "errorMessage": "",
-                        "functionName": "fillMode",
-                        "line": 351
+                        "functionName": "left",
+                        "line": 27
                     },
                     {
                         "codegenSuccessful": true,
-                        "column": 31,
-                        "durationMicroseconds": 30,
+                        "column": 25,
+                        "durationMicroseconds": 51,
+                        "errorMessage": "",
+                        "functionName": "bottom",
+                        "line": 28
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 16,
+                        "durationMicroseconds": 15,
+                        "errorMessage": "Cannot access value for name car_speed",
+                        "functionName": "speed",
+                        "line": 34
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 27,
+                        "durationMicroseconds": 39,
                         "errorMessage": "",
                         "functionName": "centerIn",
-                        "line": 350
+                        "line": 36
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 22,
+                        "durationMicroseconds": 14,
+                        "errorMessage": "Cannot access value for name battery_temp",
+                        "functionName": "temperature",
+                        "line": 43
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 24,
+                        "durationMicroseconds": 51,
+                        "errorMessage": "",
+                        "functionName": "right",
+                        "line": 40
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 25,
+                        "durationMicroseconds": 44,
+                        "errorMessage": "",
+                        "functionName": "bottom",
+                        "line": 41
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 22,
+                        "durationMicroseconds": 14,
+                        "errorMessage": "Cannot access value for name inverter_temp",
+                        "functionName": "temperature",
+                        "line": 52
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 24,
+                        "durationMicroseconds": 47,
+                        "errorMessage": "",
+                        "functionName": "right",
+                        "line": 49
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 22,
+                        "durationMicroseconds": 50,
+                        "errorMessage": "",
+                        "functionName": "top",
+                        "line": 50
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 22,
+                        "durationMicroseconds": 67,
+                        "errorMessage": "",
+                        "functionName": "top",
+                        "line": 58
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 23,
+                        "durationMicroseconds": 54,
+                        "errorMessage": "",
+                        "functionName": "left",
+                        "line": 59
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 21,
+                        "durationMicroseconds": 24,
+                        "errorMessage": "Cannot access value for name battery_temp",
+                        "functionName": "active",
+                        "line": 64
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 21,
+                        "durationMicroseconds": 14,
+                        "errorMessage": "Cannot access value for name battery_level",
+                        "functionName": "active",
+                        "line": 69
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 21,
+                        "durationMicroseconds": 11,
+                        "errorMessage": "Cannot access value for name brake_fault",
+                        "functionName": "active",
+                        "line": 74
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 22,
+                        "durationMicroseconds": 69,
+                        "errorMessage": "",
+                        "functionName": "top",
+                        "line": 80
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 23,
+                        "durationMicroseconds": 49,
+                        "errorMessage": "",
+                        "functionName": "left",
+                        "line": 81
                     }
                 ],
                 "filePath": "C:/Users/marha/Documents/solar_dynamics/dashboard_qml/Main.qml"

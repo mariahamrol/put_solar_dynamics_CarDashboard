@@ -7,7 +7,7 @@
 				{
 					"build" : ".",
 					"hasInstallRule" : true,
-					"jsonFile" : "directory-.-Debug-96237f8258bcc8d9ac5f.json",
+					"jsonFile" : "directory-.-Debug-d2c6be77742aaa8aec28.json",
 					"minimumCMakeVersion" : 
 					{
 						"string" : "3.16"
@@ -70,7 +70,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-all_aotstats-Debug-0440f74347635b23009e.json",
+					"jsonFile" : "target-all_aotstats-Debug-73eaba0355498958620b.json",
 					"name" : "all_aotstats",
 					"projectIndex" : 0
 				},
@@ -105,7 +105,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "appdashboard_qml::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-appdashboard_qml-Debug-e1315d23795ce48ab9e7.json",
+					"jsonFile" : "target-appdashboard_qml-Debug-327ff82d620f5042de4f.json",
 					"name" : "appdashboard_qml",
 					"projectIndex" : 0
 				},
@@ -119,7 +119,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "appdashboard_qml_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-appdashboard_qml_autogen_timestamp_deps-Debug-8bade24ecbe59d1d0cff.json",
+					"jsonFile" : "target-appdashboard_qml_autogen_timestamp_deps-Debug-316f2ea2ad3b0bb097ea.json",
 					"name" : "appdashboard_qml_autogen_timestamp_deps",
 					"projectIndex" : 0
 				},
@@ -175,7 +175,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "module_appdashboard_qml_aotstats_target::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-module_appdashboard_qml_aotstats_target-Debug-fef6c2c51de360f96122.json",
+					"jsonFile" : "target-module_appdashboard_qml_aotstats_target-Debug-9c64d244aaaaf09eb6f0.json",
 					"name" : "module_appdashboard_qml_aotstats_target",
 					"projectIndex" : 0
 				}

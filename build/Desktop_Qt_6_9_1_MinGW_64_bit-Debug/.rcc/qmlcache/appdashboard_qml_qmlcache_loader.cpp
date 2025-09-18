@@ -12,14 +12,35 @@ namespace _qt_qml_dashboard_qml_Main_qml {
         reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
     };
 }
-namespace _qt_qml_dashboard_qml_AudioInfoBox_qml { 
+namespace _qt_qml_dashboard_qml_TemperatureGauge_qml { 
     extern const unsigned char qmlData[];
     extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
     const QQmlPrivate::CachedQmlUnit unit = {
         reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
     };
 }
-namespace _qt_qml_dashboard_qml_TextButton_qml { 
+namespace _qt_qml_dashboard_qml_WarningIndicator_qml { 
+    extern const unsigned char qmlData[];
+    extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
+    const QQmlPrivate::CachedQmlUnit unit = {
+        reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
+    };
+}
+namespace _qt_qml_dashboard_qml_InteractiveButtons_qml { 
+    extern const unsigned char qmlData[];
+    extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
+    const QQmlPrivate::CachedQmlUnit unit = {
+        reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
+    };
+}
+namespace _qt_qml_dashboard_qml_Speedometer_qml { 
+    extern const unsigned char qmlData[];
+    extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
+    const QQmlPrivate::CachedQmlUnit unit = {
+        reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
+    };
+}
+namespace _qt_qml_dashboard_qml_Battery_qml { 
     extern const unsigned char qmlData[];
     extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
     const QQmlPrivate::CachedQmlUnit unit = {
@@ -41,8 +62,11 @@ Q_GLOBAL_STATIC(Registry, unitRegistry)
 
 Registry::Registry() {
     resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/dashboard_qml/Main.qml"), &QmlCacheGeneratedCode::_qt_qml_dashboard_qml_Main_qml::unit);
-    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/dashboard_qml/AudioInfoBox.qml"), &QmlCacheGeneratedCode::_qt_qml_dashboard_qml_AudioInfoBox_qml::unit);
-    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/dashboard_qml/TextButton.qml"), &QmlCacheGeneratedCode::_qt_qml_dashboard_qml_TextButton_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/dashboard_qml/TemperatureGauge.qml"), &QmlCacheGeneratedCode::_qt_qml_dashboard_qml_TemperatureGauge_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/dashboard_qml/WarningIndicator.qml"), &QmlCacheGeneratedCode::_qt_qml_dashboard_qml_WarningIndicator_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/dashboard_qml/InteractiveButtons.qml"), &QmlCacheGeneratedCode::_qt_qml_dashboard_qml_InteractiveButtons_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/dashboard_qml/Speedometer.qml"), &QmlCacheGeneratedCode::_qt_qml_dashboard_qml_Speedometer_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/dashboard_qml/Battery.qml"), &QmlCacheGeneratedCode::_qt_qml_dashboard_qml_Battery_qml::unit);
     QQmlPrivate::RegisterQmlUnitCacheHook registration;
     registration.structVersion = 0;
     registration.lookupCachedQmlUnit = &lookupCachedUnit;

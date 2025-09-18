@@ -5,8 +5,7 @@
 		"commands" : 
 		[
 			"add_custom_target",
-			"_qt_internal_deferred_aotstats_setup",
-			"add_dependencies"
+			"_qt_internal_deferred_aotstats_setup"
 		],
 		"files" : 
 		[
@@ -33,13 +32,7 @@
 			{
 				"command" : 0,
 				"file" : 0,
-				"line" : 1149,
-				"parent" : 2
-			},
-			{
-				"command" : 2,
-				"file" : 0,
-				"line" : 1154,
+				"line" : 1210,
 				"parent" : 2
 			}
 		]
@@ -47,16 +40,11 @@
 	"dependencies" : 
 	[
 		{
-			"backtrace" : 4,
-			"id" : "appdashboard_qml_qmltyperegistration::@6890427a1f51a3e7e1df"
+			"id" : "module_appdashboard_qml_aotstats_target::@6890427a1f51a3e7e1df"
 		}
 	],
-	"folder" : 
-	{
-		"name" : "QtInternalTargets"
-	},
-	"id" : "module_appdashboard_qml_aotstats_target::@6890427a1f51a3e7e1df",
-	"name" : "module_appdashboard_qml_aotstats_target",
+	"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+	"name" : "all_aotstats",
 	"paths" : 
 	{
 		"build" : ".",
@@ -79,7 +67,11 @@
 				2,
 				3,
 				4,
-				5
+				5,
+				6,
+				7,
+				8,
+				9
 			]
 		}
 	],
@@ -88,13 +80,19 @@
 		{
 			"backtrace" : 3,
 			"isGenerated" : true,
-			"path" : "build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/module_appdashboard_qml_aotstats_target",
+			"path" : "build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/all_aotstats",
 			"sourceGroupIndex" : 0
 		},
 		{
 			"backtrace" : 0,
 			"isGenerated" : true,
-			"path" : "build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/module_appdashboard_qml_aotstats_target.rule",
+			"path" : "build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/all_aotstats.rule",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.rcc/qmlcache/all_aotstats.aotstats.rule",
 			"sourceGroupIndex" : 1
 		},
 		{
@@ -106,13 +104,31 @@
 		{
 			"backtrace" : 0,
 			"isGenerated" : true,
-			"path" : "build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.rcc/qmlcache/appdashboard_qml_AudioInfoBox_qml.cpp.rule",
+			"path" : "build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.rcc/qmlcache/appdashboard_qml_InteractiveButtons_qml.cpp.rule",
 			"sourceGroupIndex" : 1
 		},
 		{
 			"backtrace" : 0,
 			"isGenerated" : true,
 			"path" : "build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.rcc/qmlcache/appdashboard_qml_Main_qml.cpp.rule",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.rcc/qmlcache/appdashboard_qml_Speedometer_qml.cpp.rule",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.rcc/qmlcache/appdashboard_qml_TemperatureGauge_qml.cpp.rule",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.rcc/qmlcache/appdashboard_qml_WarningIndicator_qml.cpp.rule",
 			"sourceGroupIndex" : 1
 		},
 		{

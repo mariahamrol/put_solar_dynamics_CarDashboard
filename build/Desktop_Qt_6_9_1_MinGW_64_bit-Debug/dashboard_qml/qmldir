@@ -2,6 +2,9 @@ module dashboard_qml
 typeinfo appdashboard_qml.qmltypes
 prefer :/qt/qml/dashboard_qml/
 Main 1.0 Main.qml
-AudioInfoBox 1.0 AudioInfoBox.qml
-TextButton 1.0 TextButton.qml
+TemperatureGauge 1.0 TemperatureGauge.qml
+WarningIndicator 1.0 WarningIndicator.qml
+InteractiveButtons 1.0 InteractiveButtons.qml
+Speedometer 1.0 Speedometer.qml
+Battery 1.0 Battery.qml
 
