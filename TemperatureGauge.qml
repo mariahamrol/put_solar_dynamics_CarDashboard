@@ -8,7 +8,7 @@ Item {
     property real maxTemp: 100
 
     width: 200
-    height: 320
+    height: 130
 
     Canvas{
         anchors.fill: parent
@@ -16,13 +16,13 @@ Item {
             var ctx = getContext("2d");
             ctx.reset()
 
-            var outerRadius = 95
-            var innerRadius = 70
+            var outerRadius = height*0.7
+            var innerRadius = height*0.5
 
             function drawArcSegment(startAngle,endAngle,color){
                 ctx.beginPath()
-                ctx.arc(width/2,height-80,outerRadius,startAngle,endAngle,false)
-                ctx.arc(width/2,height-80,innerRadius,endAngle,startAngle,true)
+                ctx.arc(width/2,height*0.9,outerRadius,startAngle,endAngle,false)
+                ctx.arc(width/2,height*0.9,innerRadius,endAngle,startAngle,true)
                 ctx.closePath()
                 ctx.fillStyle = color
                 ctx.fill()
@@ -49,7 +49,7 @@ Item {
             var pointerLength = 30
             var baseWidth = 10
             var centreX = width/2
-            var centreY = height - 80
+            var centreY = height * 0.9
 
             var tipX = centreX + Math.cos(pointerAngle) * outerRadius
             var tipY = centreY + Math.sin(pointerAngle) * outerRadius
@@ -75,15 +75,10 @@ Item {
 
             ctx.fill()
 
-            ctx.font = "40px " + orbitronFont.name
+            ctx.font = "35px " + orbitronFont.name
             ctx.fillStyle = "white"
             ctx.textAlign = "center"
             ctx.fillText(root.temperature.toString() + qsTr("\u2103"),centreX,centreY)
-
-            ctx.font = "20px " + orbitronFont.name
-            ctx.fillStyle = "white"
-            ctx.textAlign = "center"
-            ctx.fillText(root.label,centreX,centreY+30)
         }
     }
 }

@@ -4,7 +4,7 @@ import QtQuick.Controls
 Item {
     id: root
     property int speed: 0
-    property int maxSpeed: 200
+    property int maxSpeed: 90
     width: 400
     height: 400
 
