@@ -1,0 +1,21 @@
+void NetworkController::onDashboardFaultReceived(uint8_t fault_code)
+{
+    m_dataModel->setDashboardFault(static_cast<int>(fault_code));
+    if (fault_code != 0) {
+        qWarning() << "NetworkController: Błąd dashboardu, kod:" << fault_code;
+    }
+}
+
+void NetworkController::onEStopReceived(bool active)
+{
+    m_dataModel->setEStop(active);
+    if (active) {
+        qCritical() << "NetworkController: E-STOP AKTYWNY!";
+    }
+}
+
+void NetworkController::validateData()
+{
+    // Tu można dodać dodatkową logikę walidacji danych
+    // np. sprawdzenie czy wartości są spójne między sobą
+}

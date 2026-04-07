@@ -1,5 +1,5 @@
-import QtQuick
-import QtQuick.Controls
+import QtQuick 2.15
+import QtQuick.Controls 2.15
 
 Item {
     id: root
@@ -7,6 +7,21 @@ Item {
     property int maxSpeed: 90
     width: 400
     height: 400
+    
+    // Płynna animacja prędkości
+    property real animatedSpeed: 0
+    
+    Behavior on animatedSpeed {
+        NumberAnimation {
+            duration: 300
+            easing.type: Easing.OutCubic
+        }
+    }
+    
+    onSpeedChanged: {
+        animatedSpeed = speed
+        speedometer.requestPaint()
+    }
 
     Canvas {
         id: speedometer
@@ -61,7 +76,7 @@ Item {
             ctx.font = "30px " + orbitronFont.name
             ctx.fillText("km/h",centreX,centreY+160)
 
-            var needleAngle = (Math.PI * 0.75) + (root.speed / root.maxSpeed) * (Math.PI * 1.5)
+            var needleAngle = (Math.PI * 0.75) + (root.animatedSpeed / root.maxSpeed) * (Math.PI * 1.5)
             var needleLength = radius - 40
             var needleBaseWidth = 12
 

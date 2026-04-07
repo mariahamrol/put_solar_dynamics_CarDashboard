@@ -1,5 +1,5 @@
-import QtQuick
-import QtQuick.Controls
+import QtQuick 2.15
+import QtQuick.Controls 2.15
 
 Item {
     id: root
@@ -49,7 +49,7 @@ Item {
             // }
 
             Text{
-                text: voltage + "V" + " / " + current + "A"
+                text: voltage.toFixed(1) + "V" + " / " + current.toFixed(1) + "A"
                 color: "white"
                 font.pixelSize: 20
                 font.family: orbitronFont.name

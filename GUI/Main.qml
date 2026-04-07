@@ -1,6 +1,6 @@
-import QtQuick
-import QtQuick.Controls
-import QtQuick.Shapes
+import QtQuick 2.15
+import QtQuick.Controls 2.15
+import QtQuick.Shapes 1.15
 
 
 ApplicationWindow{
@@ -10,30 +10,33 @@ ApplicationWindow{
     color: "black"
     title: "PUT Solar Dynamics, Dashboard"
 
-    //Check on can hat if those are binary or integer
-    //Do i have to conert from one value to the other
-    //All these values below you get from can bus
-
-    property int car_speed: 50
+    // Dane pojazdu są teraz dostarczane przez vehicleData (VehicleDataModel)
+    // który jest połączony z CAN bus przez NetworkController
+    
+    // Używamy wartości bezpośrednio z vehicleData
+    property int car_speed: vehicleData.carSpeed
 
     //Battery
-    property int battery_level: 10
-    property real battery_temp: 50
-    property real battery_voltage: 45
-    property real battery_currrent: 30
-    //Inverter
-    property real inverter_temp: 44
-    property real inverter_voltage: 45
-    property real inverter_currrent: 30
-    //Faults
-    property bool brake_fault: true
-    property bool gas_pedal_fault: true
-    property bool inverter_fault: true
-    property bool engine_fault: true
+    property int battery_level: vehicleData.batteryLevel
+    property real battery_temp: vehicleData.batteryTemp
+    property real battery_voltage: vehicleData.batteryVoltage
+    property real battery_currrent: vehicleData.batteryCurrent
+    
+    //Motor
+    property real motor_temp: vehicleData.motorTemp
+    
+    //Faults (0 = OK, >0 = błąd)
+    property bool brake_fault: vehicleData.brakeFault > 0
+    property bool gas_pedal_fault: vehicleData.gasPedalFault > 0
+    property bool inverter_fault: vehicleData.inverterFault > 0
+    property bool engine_fault: vehicleData.engineFault > 0
+    
+    //E-Stop
+    property bool e_stop: vehicleData.eStop
 
     FontLoader {
         id: orbitronFont
-        source: "file:///C:/Users/marha/Documents/solar_dynamics/project/dashboard_qml/assets/fonts/Orbitron-VariableFont_wght.ttf"
+        source: "qrc:/assets/fonts/Orbitron-VariableFont_wght.ttf"
     }
 
     Speedometer{
@@ -48,8 +51,8 @@ ApplicationWindow{
         anchors.bottom: parent.bottom
         anchors.left: carSpeed.right
         anchors.margins: 60
-        temperature: inverter_temp
-        label: "Falownik"
+        temperature: motor_temp
+        label: "Silnik"
         maxTemp: 70
     }
 
@@ -58,7 +61,7 @@ ApplicationWindow{
         anchors.bottom: inverterDisplay.top
         anchors.horizontalCenter: inverterDisplay.horizontalCenter
         //anchors.bottomMargin: 20
-        temperature: battery_temp
+        temperature: motor_temp
         maxTemp: 70
     }
 
@@ -98,31 +101,37 @@ ApplicationWindow{
         spacing: 20
 
         WarningIndicator{
-            active: battery_temp>40
-            icon: "file:///C:/Users/marha/Documents/solar_dynamics/project/dashboard_qml/assets/icons/high-temperature.png"
+            active: e_stop
+            icon: "qrc:/assets/icons/engine.png"
+            // E-STOP - najwyższy priorytet
         }
 
         WarningIndicator{
-            active: battery_level<20 //not sure if you need it just inform about improper temperature
-            icon: "file:///C:/Users/marha/Documents/solar_dynamics/project/dashboard_qml/assets/icons/low-battery_5001335.png"
+            active: battery_temp>40
+            icon: "qrc:/assets/icons/high-temperature.png"
+        }
+
+        WarningIndicator{
+            active: battery_level<20
+            icon: "qrc:/assets/icons/low-battery_5001335.png"
         }
 
         WarningIndicator{
             active: brake_fault
-            icon: "file:///C:/Users/marha/Documents/solar_dynamics/project/dashboard_qml/assets/icons/brake-system-warning.png"
+            icon: "qrc:/assets/icons/brake-system-warning.png"
         }
         WarningIndicator{
             active: gas_pedal_fault
-            icon: "file:///C:/Users/marha/Documents/solar_dynamics/project/dashboard_qml/assets/icons/pedal.png"
+            icon: "qrc:/assets/icons/pedal.png"
         }
         WarningIndicator{
             active: inverter_fault
-            icon: "file:///C:/Users/marha/Documents/solar_dynamics/project/dashboard_qml/assets/icons/inverter.png"
+            icon: "qrc:/assets/icons/inverter.png"
 
         }
         WarningIndicator{
             active: engine_fault
-            icon: "file:///C:/Users/marha/Documents/solar_dynamics/project/dashboard_qml/assets/icons/engine.png"
+            icon: "qrc:/assets/icons/engine.png"
 
         }
     }
