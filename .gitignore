@@ -1,0 +1,83 @@
+# Build directories
+build/
+GUI/build/
+**/build/
+**/Build/
+cmake-build-*/
+
+# Qt Creator files
+*.pro.user
+*.pro.user.*
+*.autosave
+CMakeLists.txt.user
+CMakeLists.txt.user.*
+qtcsettings.cmake
+
+# Compiled Object files
+*.o
+*.obj
+*.slo
+*.lo
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Compiled Static libraries
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+appdashboard_qml
+
+# Qt MOC files
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.moc
+
+# Qt RCC files
+*.qrc.depends
+*_qmlcache.qrc
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Log files
+*.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Zone Identifier files (Windows WSL)
+*.Identifier
+
+# PDF files (już masz w repo)
+# Jeśli chcesz je zignorować:
+# *.pdf

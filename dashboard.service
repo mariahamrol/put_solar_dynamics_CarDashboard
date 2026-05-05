@@ -1,0 +1,25 @@
+[Unit]
+Description=PUT Solar Dynamics Dashboard
+After=network.target can-setup.service
+Requires=can-setup.service
+
+[Service]
+Type=simple
+User=pi
+Group=pi
+WorkingDirectory=/home/pi/put_solar_dynamics_CarDashboard/GUI/build
+ExecStart=/home/pi/put_solar_dynamics_CarDashboard/GUI/build/appdashboard_qml
+Restart=always
+RestartSec=5
+
+# Environment
+Environment="DISPLAY=:0"
+Environment="QT_QPA_PLATFORM=eglfs"
+Environment="QT_QPA_EGLFS_ALWAYS_SET_MODE=1"
+
+# Logging
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

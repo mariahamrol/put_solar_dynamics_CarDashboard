@@ -1,3 +1,0 @@
-set(__QT_DEPLOY_TARGET_appdashboard_qml_FILE C:/Users/marha/Documents/solar_dynamics/dashboard_qml/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/appdashboard_qml.exe)
-set(__QT_DEPLOY_TARGET_appdashboard_qml_TYPE EXECUTABLE)
-set(__QT_DEPLOY_TARGET_appdashboard_qml_RUNTIME_DLLS C:/Qt/6.9.1/mingw_64/bin/Qt6Quick.dll;C:/Qt/6.9.1/mingw_64/bin/Qt6QmlMeta.dll;C:/Qt/6.9.1/mingw_64/bin/Qt6QmlWorkerScript.dll;C:/Qt/6.9.1/mingw_64/bin/Qt6QmlModels.dll;C:/Qt/6.9.1/mingw_64/bin/Qt6Qml.dll;C:/Qt/6.9.1/mingw_64/bin/Qt6Network.dll;C:/Qt/6.9.1/mingw_64/bin/Qt6OpenGL.dll;C:/Qt/6.9.1/mingw_64/bin/Qt6Gui.dll;C:/Qt/6.9.1/mingw_64/bin/Qt6Core.dll)

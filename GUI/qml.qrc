@@ -1,0 +1,21 @@
+<RCC>
+    <qresource prefix="/">
+        <file>Main.qml</file>
+        <file>WarningIndicator.qml</file>
+        <file>InteractiveButtons.qml</file>
+        <file>Speedometer.qml</file>
+        <file>Battery.qml</file>
+        <file>ComponentInfo.qml</file>
+        <file>TemperatureGauge.qml</file>
+        <file>assets/fonts/Orbitron-VariableFont_wght.ttf</file>
+        <file>assets/icons/battery.png</file>
+        <file>assets/icons/brake-system-warning.png</file>
+        <file>assets/icons/engine.png</file>
+        <file>assets/icons/high-temperature.png</file>
+        <file>assets/icons/horn_638456.png</file>
+        <file>assets/icons/inverter.png</file>
+        <file>assets/icons/low-battery_5001335.png</file>
+        <file>assets/icons/pedal.png</file>
+        <file>assets/icons/3b1e5683364d94cdd17cb2c42c937c5e.png</file>
+    </qresource>
+</RCC>

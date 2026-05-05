@@ -1,5 +1,5 @@
-import QtQuick
-import QtQuick.Controls
+import QtQuick 2.15
+import QtQuick.Controls 2.15
 
 Item {
     id: root
@@ -9,8 +9,24 @@ Item {
 
     width: 200
     height: 130
+    
+    // Płynna animacja temperatury
+    property real animatedTemp: 0
+    
+    Behavior on animatedTemp {
+        NumberAnimation {
+            duration: 500
+            easing.type: Easing.OutCubic
+        }
+    }
+    
+    onTemperatureChanged: {
+        animatedTemp = temperature
+        tempCanvas.requestPaint()
+    }
 
     Canvas{
+        id: tempCanvas
         anchors.fill: parent
         onPaint: {
             var ctx = getContext("2d");
@@ -44,7 +60,7 @@ Item {
 
             drawArcSegment(orangeEnd,endAngle,"#af0000")
 
-            var temp = Math.min(Math.max(0,root.temperature),root.maxTemp)
+            var temp = Math.min(Math.max(0,root.animatedTemp),root.maxTemp)
             var pointerAngle = startAngle + (temp / root.maxTemp) * (endAngle - startAngle)
             var pointerLength = 30
             var baseWidth = 10
@@ -78,7 +94,8 @@ Item {
             ctx.font = "35px " + orbitronFont.name
             ctx.fillStyle = "white"
             ctx.textAlign = "center"
-            ctx.fillText(root.temperature.toString() + qsTr("\u2103"),centreX,centreY)
+            // Formatuj temperaturę do 1 miejsca po przecinku
+            ctx.fillText(root.animatedTemp.toFixed(1) + qsTr("\u2103"),centreX,centreY)
         }
     }
 }
